@@ -1,9 +1,8 @@
 function minDate(dates) {
-  //write you code here
-	return dates.reduce((min, date) => {
+    return dates.reduce((min, date) => {
         return new Date(date.replaceAll("/", "-")) < new Date(min.replaceAll("/", "-")) ? date : min;
     });
-
+}
 // Do not change the code
 
 var dates = [
